@@ -45,14 +45,7 @@
     "kind": "http",
     "method": "GET",
     "path": "/api/stop"
-   },
-   "more": [
-    {
-     "kind": "http",
-     "method": "GET",
-     "path": "/socket.io/?EIO=4&transport=polling&t=Q85eRAG&b64=1"
-    }
-   ]
+   }
   },
   {
    "id": "next",
@@ -62,7 +55,14 @@
     "kind": "http",
     "method": "GET",
     "path": "/api/next"
-   }
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/socket.io/?EIO=4&transport=polling&t=Q8ftLCC&b64=1"
+    }
+   ]
   },
   {
    "id": "previous",
@@ -130,8 +130,8 @@
    }
   },
   {
-   "id": "rotate",
-   "name": "Set Rotation of Asset",
+   "id": "setAction",
+   "name": "Set Action of Asset",
    "options": [
     {
      "id": "clip",
@@ -140,30 +140,30 @@
      "default": "0"
     },
     {
-     "id": "rotation",
-     "label": "Rotation",
+     "id": "action",
+     "label": "Action",
      "type": "select",
-     "default": "0",
+     "default": "true",
      "choices": [
       {
        "id": "0",
-       "label": "0"
+       "label": "pause"
       },
       {
-       "id": "90",
-       "label": "90"
+       "id": "1",
+       "label": "playNext"
       },
       {
-       "id": "180",
-       "label": "180"
+       "id": "2",
+       "label": "next"
       },
       {
-       "id": "270",
-       "label": "270"
+       "id": "3",
+       "label": "loop"
       },
       {
-       "id": "360",
-       "label": "360"
+       "id": "4",
+       "label": "reset"
       }
      ]
     }
@@ -171,15 +171,16 @@
    "send": {
     "kind": "http",
     "method": "GET",
-    "path": "/api/asset/{{option.clip}}/rotate/{{option.rotation|map}}0"
+    "path": "/api/asset/{{option.clip}}/action/{{option.action|map}}"
    },
    "maps": {
-    "rotation": {
-     "0": "",
-     "90": "9",
-     "180": "18",
-     "270": "27",
-     "360": "36"
+    "action": {
+     "0": "0",
+     "1": "1",
+     "2": "2",
+     "3": "3",
+     "4": "4",
+     "true": "true"
     }
    }
   },

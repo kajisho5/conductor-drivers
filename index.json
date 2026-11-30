@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-11-22T23:54:23.390Z",
+ "generatedAt": "2026-11-30T00:47:19.775Z",
  "drivers": [
   {
    "id": "m-ableton-osc",
@@ -86,9 +86,9 @@
    "transport": "http",
    "version": "2.4.2",
    "minAppVersion": "0.6.0",
-   "actions": 12,
+   "actions": 13,
    "allActions": 17,
-   "bytes": 9826
+   "bytes": 10856
   },
   {
    "id": "m-aja-kipro",
@@ -97,9 +97,9 @@
    "transport": "http",
    "version": "3.4.0",
    "minAppVersion": "0.6.0",
-   "actions": 20,
+   "actions": 19,
    "allActions": 21,
-   "bytes": 9944
+   "bytes": 9486
   },
   {
    "id": "m-aja-kumo",
@@ -221,6 +221,17 @@
    "actions": 15,
    "allActions": 24,
    "bytes": 10067
+  },
+  {
+   "id": "m-attend2it-speakertimer",
+   "name": "Attend2IT Speakertimer.co.uk",
+   "category": "Attend2IT",
+   "transport": "http",
+   "version": "1.0.0-beta3",
+   "minAppVersion": "0.6.0",
+   "actions": 1,
+   "allActions": 10,
+   "bytes": 1567
   },
   {
    "id": "m-audac-mtx",
@@ -405,9 +416,9 @@
    "transport": "tcp",
    "version": "2.0.3",
    "minAppVersion": "0.6.0",
-   "actions": 3,
+   "actions": 4,
    "allActions": 6,
-   "bytes": 5439
+   "bytes": 5647
   },
   {
    "id": "m-biamp-tesira",
@@ -506,7 +517,7 @@
    "minAppVersion": "0.6.0",
    "actions": 12,
    "allActions": 12,
-   "bytes": 5548
+   "bytes": 5550
   },
   {
    "id": "m-boxcast-api",
@@ -539,7 +550,7 @@
    "minAppVersion": "0.6.0",
    "actions": 10,
    "allActions": 11,
-   "bytes": 16260
+   "bytes": 16274
   },
   {
    "id": "m-cablematters-matrix",
@@ -801,9 +812,9 @@
    "transport": "tcp",
    "version": "1.1.3",
    "minAppVersion": "0.6.0",
-   "actions": 5,
+   "actions": 6,
    "allActions": 50,
-   "bytes": 9274
+   "bytes": 9971
   },
   {
    "id": "m-dashare-multiplay",
@@ -990,7 +1001,7 @@
    "minAppVersion": "0.6.0",
    "actions": 8,
    "allActions": 10,
-   "bytes": 5997
+   "bytes": 6000
   },
   {
    "id": "m-etc-eos",
@@ -1312,6 +1323,17 @@
    "bytes": 1646
   },
   {
+   "id": "m-hologfx-holographics",
+   "name": "hologfx.io Holographics",
+   "category": "hologfx.io",
+   "transport": "http",
+   "version": "2.0.2",
+   "minAppVersion": "0.6.0",
+   "actions": 1,
+   "allActions": 6,
+   "bytes": 2122
+  },
+  {
    "id": "m-ibm-watson",
    "name": "IBM Watson",
    "category": "IBM",
@@ -1450,9 +1472,9 @@
    "transport": "http",
    "version": "4.0.0",
    "minAppVersion": "0.6.0",
-   "actions": 2,
+   "actions": 3,
    "allActions": 20,
-   "bytes": 1382
+   "bytes": 1713
   },
   {
    "id": "m-irisdown-countdowntimer",
@@ -1477,15 +1499,15 @@
    "bytes": 5066
   },
   {
-   "id": "m-josephadams-scriptlauncher",
-   "name": "Joseph Adams Script Launcher",
+   "id": "m-josephadams-gamepadio",
+   "name": "Joseph Adams gamepad-io",
    "category": "Joseph Adams",
    "transport": "http",
-   "version": "1.9.0",
+   "version": "1.0.0",
    "minAppVersion": "0.6.0",
-   "actions": 2,
-   "allActions": 77,
-   "bytes": 1637
+   "actions": 1,
+   "allActions": 22,
+   "bytes": 1476
   },
   {
    "id": "m-joy-playdeck",
@@ -2803,9 +2825,9 @@
    "transport": "http",
    "version": "2.3.1",
    "minAppVersion": "0.6.0",
-   "actions": 27,
+   "actions": 28,
    "allActions": 32,
-   "bytes": 16120
+   "bytes": 16929
   },
   {
    "id": "m-symetrix-dsp",
@@ -2850,6 +2872,17 @@
    "actions": 2,
    "allActions": 2,
    "bytes": 2245
+  },
+  {
+   "id": "m-techministry-spotifycontroller",
+   "name": "Tech Ministry Spotify Controller",
+   "category": "Tech Ministry",
+   "transport": "http",
+   "version": "2.3.0",
+   "minAppVersion": "0.6.0",
+   "actions": 1,
+   "allActions": 19,
+   "bytes": 1536
   },
   {
    "id": "m-telestream-prism",

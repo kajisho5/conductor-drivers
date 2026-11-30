@@ -558,7 +558,7 @@
     "kind": "http",
     "method": "POST",
     "path": "/api/ABCD/graphic/undefined/update",
-    "body": "{\"refreshCount\":1795390907299}",
+    "body": "{\"refreshCount\":1795998807644}",
     "contentType": "application/json"
    }
   },
@@ -829,7 +829,7 @@
     "kind": "http",
     "method": "POST",
     "path": "/api/ABCD/graphic/undefined/update",
-    "body": "{\"removePinCount\":1795390911628}",
+    "body": "{\"removePinCount\":1795998811935}",
     "contentType": "application/json"
    }
   },
