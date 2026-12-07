@@ -937,25 +937,6 @@
    }
   },
   {
-   "id": "setRedialRetries",
-   "name": "Set Redial Retries",
-   "options": [
-    {
-     "id": "retries",
-     "label": "Retries",
-     "type": "number",
-     "default": 1,
-     "min": 0,
-     "max": 20
-    }
-   ],
-   "send": {
-    "kind": "bytes",
-    "data": "AT#NBR={{option.retries}}",
-    "encoding": "text"
-   }
-  },
-  {
    "id": "setRedialWaitTime",
    "name": "Set Redial Wait Time",
    "options": [
@@ -1225,8 +1206,8 @@
    },
    "maps": {
     "clk": {
-     "0": "0AT&VAT#SUPAT&VAT#SUP",
-     "1": "1"
+     "0": "0",
+     "1": "1AT&VAT#SUPAT&VAT#SUP"
     }
    }
   },
@@ -1681,7 +1662,7 @@
    "maps": {
     "zin": {
      "0": "0",
-     "1": "1AT&VAT#SUPAT&V"
+     "1": "1"
     }
    }
   },
@@ -1713,7 +1694,7 @@
    },
    "maps": {
     "imp": {
-     "0": "0AT#SUP",
+     "0": "0AT&VAT#SUPAT&VAT#SUP",
      "1": "1"
     }
    }

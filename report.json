@@ -129,11 +129,12 @@
   "license": "MIT",
   "status": "ok",
   "actions": 58,
-  "converted": 51,
+  "converted": 50,
   "reasons": {
    "no-send": 3,
    "text-slot": 1,
-   "verify-mismatch": 3
+   "verify-mismatch": 3,
+   "number-slot": 1
   },
   "errors": [],
   "chatty": false,
@@ -236,7 +237,8 @@
   "converted": 13,
   "reasons": {
    "verify-path": 1,
-   "verify-multi-request": 2,
+   "verify-multi-request": 1,
+   "part0-verify-multi-request": 1,
    "path-overlap": 1
   },
   "errors": [],
@@ -619,14 +621,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 10,
-  "converted": 1,
+  "converted": 0,
   "reasons": {
-   "no-send": 9
+   "no-send": 9,
+   "verify-no-send": 1
   },
   "errors": [],
-  "chatty": true,
+  "chatty": false,
   "truncated": false,
-  "result": "partial"
+  "result": "list-only"
  },
  {
   "id": "audac-mtx",
@@ -1300,10 +1303,11 @@
   "license": "MIT",
   "status": "ok",
   "actions": 6,
-  "converted": 4,
+  "converted": 3,
   "reasons": {
    "error": 1,
-   "number-slot": 1
+   "number-slot": 1,
+   "no-send": 1
   },
   "errors": [],
   "chatty": true,
@@ -1831,7 +1835,7 @@
   "converted": 0,
   "reasons": {
    "number-slot": 4,
-   "overlap": 2
+   "no-send": 2
   },
   "errors": [],
   "chatty": false,
@@ -2048,16 +2052,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 42,
-  "converted": 0,
+  "converted": 1,
   "reasons": {
    "no-send": 40,
-   "verify-no-send": 1,
    "error": 1
   },
   "errors": [],
   "chatty": false,
   "truncated": false,
-  "result": "list-only"
+  "result": "partial"
  },
  {
   "id": "chyronhego-lyric",
@@ -2365,9 +2368,9 @@
   "actions": 50,
   "converted": 6,
   "reasons": {
-   "overlap": 22,
+   "overlap": 21,
    "option-breaks-send": 10,
-   "number-slot": 5,
+   "number-slot": 6,
    "verify-mismatch": 1,
    "no-send": 5,
    "text-slot": 1
@@ -2713,10 +2716,10 @@
   "license": "MIT",
   "status": "ok",
   "actions": 11,
-  "converted": 6,
+  "converted": 7,
   "reasons": {
    "number-slot": 2,
-   "no-send": 2,
+   "no-send": 1,
    "text-slot": 1
   },
   "errors": [],
@@ -3548,8 +3551,7 @@
   "actions": 2,
   "converted": 0,
   "reasons": {
-   "option-breaks-send": 1,
-   "number-slot": 1
+   "number-slot": 2
   },
   "errors": [],
   "chatty": false,
@@ -4174,14 +4176,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 6,
-  "converted": 1,
+  "converted": 0,
   "reasons": {
-   "no-send": 5
+   "no-send": 5,
+   "verify-no-send": 1
   },
   "errors": [],
-  "chatty": true,
+  "chatty": false,
   "truncated": false,
-  "result": "partial"
+  "result": "list-only"
  },
  {
   "id": "homeassistant-server",
@@ -4469,9 +4472,9 @@
   "license": "MIT",
   "status": "ok",
   "actions": 20,
-  "converted": 3,
+  "converted": 2,
   "reasons": {
-   "no-send": 17
+   "no-send": 18
   },
   "errors": [],
   "chatty": false,
@@ -4515,15 +4518,16 @@
   "license": "MIT",
   "status": "ok",
   "actions": 22,
-  "converted": 1,
+  "converted": 0,
   "reasons": {
    "error": 9,
-   "no-send": 12
+   "no-send": 12,
+   "verify-no-send": 1
   },
   "errors": [],
-  "chatty": false,
+  "chatty": true,
   "truncated": false,
-  "result": "partial"
+  "result": "list-only"
  },
  {
   "id": "josephadams-scriptlauncher",
@@ -4532,15 +4536,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 77,
-  "converted": 0,
+  "converted": 1,
   "reasons": {
-   "no-send": 74,
-   "verify-no-send": 3
+   "no-send": 75,
+   "verify-no-send": 1
   },
   "errors": [],
   "chatty": false,
   "truncated": false,
-  "result": "list-only"
+  "result": "partial"
  },
  {
   "id": "joy-playdeck",
@@ -4624,7 +4628,7 @@
    "part0-body-text-slot": 1,
    "part0-body-number-slot": 1,
    "body-text-slot": 2,
-   "part0-verify-multi-request": 1
+   "multi-request": 1
   },
   "errors": [],
   "chatty": false,
@@ -6443,11 +6447,11 @@
   "license": "MIT",
   "status": "ok",
   "actions": 22,
-  "converted": 15,
+  "converted": 16,
   "reasons": {
-   "no-send": 3,
-   "parts-map-differs": 1,
+   "no-send": 2,
    "verify-multi-request": 1,
+   "parts-map-differs": 1,
    "part0-verify-multi-request": 2
   },
   "errors": [],
@@ -6645,10 +6649,10 @@
   "actions": 32,
   "converted": 23,
   "reasons": {
-   "option-breaks-send": 4,
+   "option-breaks-send": 5,
    "text-slot": 2,
-   "parts-map-differs": 2,
-   "part0-text-slot": 1
+   "part0-number-slot": 1,
+   "parts-map-differs": 1
   },
   "errors": [],
   "chatty": false,
@@ -7738,7 +7742,7 @@
   "result": "crashed",
   "errors": [
    "host exited 1",
-   "sony-cled: ok actions=16 runs=16 44557ms\nsony-cled: ok actions=16 runs=16 69307ms (chatty)\nfile:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468\n  writeFileSync(outFile, JSON.stringify(res));\n                              ^\n\nRangeError: Invalid string length\n    at JSON.stringify (<anonymous>)\n    at file:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468:31\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n\nNode.js v22.23.5\n"
+   "sony-cled: ok actions=16 runs=16 44558ms\nsony-cled: ok actions=16 runs=16 69607ms (chatty)\nfile:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468\n  writeFileSync(outFile, JSON.stringify(res));\n                              ^\n\nRangeError: Invalid string length\n    at JSON.stringify (<anonymous>)\n    at file:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468:31\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n\nNode.js v22.23.5\n"
   ]
  },
  {
@@ -7986,8 +7990,8 @@
   "actions": 32,
   "converted": 28,
   "reasons": {
-   "path-overlap": 2,
-   "verify-multi-request": 2
+   "verify-multi-request": 2,
+   "path-overlap": 2
   },
   "errors": [],
   "chatty": false,
@@ -8003,9 +8007,9 @@
   "actions": 129,
   "converted": 63,
   "reasons": {
-   "text-slot": 13,
+   "text-slot": 14,
    "option-breaks-send": 3,
-   "verify-mismatch": 17,
+   "verify-mismatch": 16,
    "no-send": 19,
    "overlap": 11,
    "too-many-choices": 1,
@@ -8155,8 +8159,8 @@
   "actions": 10,
   "converted": 0,
   "reasons": {
-   "no-send": 9,
-   "verify-no-send": 1
+   "verify-no-send": 1,
+   "no-send": 9
   },
   "errors": [],
   "chatty": true,
@@ -8186,12 +8190,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 3,
-  "converted": 0,
-  "reasons": {},
+  "converted": 1,
+  "reasons": {
+   "no-send": 1,
+   "error": 1
+  },
   "errors": [],
   "chatty": false,
   "truncated": false,
-  "result": "no-send"
+  "result": "partial"
  },
  {
   "id": "techministry-timekeeper",
@@ -8201,11 +8208,15 @@
   "status": "ok",
   "actions": 8,
   "converted": 0,
-  "reasons": {},
+  "reasons": {
+   "no-send": 6,
+   "verify-no-send": 1,
+   "error": 1
+  },
   "errors": [],
-  "chatty": false,
+  "chatty": true,
   "truncated": false,
-  "result": "no-send"
+  "result": "list-only"
  },
  {
   "id": "telegram-bot",

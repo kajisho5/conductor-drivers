@@ -115,6 +115,16 @@
    ]
   },
   {
+   "id": "ptSpeedD",
+   "name": "Up/Down/Left/Right - Speed Down",
+   "options": [],
+   "send": {
+    "kind": "http",
+    "method": "GET",
+    "path": "/cgi-bin/aw_ptz?cmd=%23AXI&res=1"
+   }
+  },
+  {
    "id": "splitDualLeg",
    "name": "Split Dual Leg",
    "options": [],
@@ -220,6 +230,17 @@
    "backgroundColor": "#000000",
    "action": {
     "definitionId": "home",
+    "options": {}
+   }
+  },
+  {
+   "id": "pan-tilt-speed-down",
+   "category": "Up/Down/Left/Right",
+   "name": "Speed Down",
+   "text": "SPEED\nDOWN",
+   "backgroundColor": "#000000",
+   "action": {
+    "definitionId": "ptSpeedD",
     "options": {}
    }
   },

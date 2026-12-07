@@ -117,8 +117,8 @@
    }
   },
   {
-   "id": "zoomY",
-   "name": "Zoom Y Axis",
+   "id": "zoomXY",
+   "name": "Zoom X & Y Axis",
    "options": [
     {
      "id": "selectedDirection",
@@ -140,13 +140,13 @@
    ],
    "send": {
     "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"{{option.selectedDirection|map}}}",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command{{option.selectedDirection|map}}}",
     "encoding": "text"
    },
    "maps": {
     "selectedDirection": {
-     "+": "+\"}],\"sequenceNumber\":25",
-     "-": "-\"}],\"sequenceNumber\":26"
+     "+": "+\"}],\"sequenceNumber\":28",
+     "-": "-\"}],\"sequenceNumber\":29"
     }
    }
   },
@@ -251,7 +251,14 @@
     "kind": "bytes",
     "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"shift + command + H\"}],\"sequenceNumber\":43}",
     "encoding": "text"
-   }
+   },
+   "more": [
+    {
+     "kind": "bytes",
+     "data": "{\"action\":\"get\",\"sequenceNumber\":44}",
+     "encoding": "text"
+    }
+   ]
   },
   {
    "id": "togglePeakHold",
@@ -259,7 +266,7 @@
    "options": [],
    "send": {
     "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"P\"}],\"sequenceNumber\":44}",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"P\"}],\"sequenceNumber\":45}",
     "encoding": "text"
    }
   },
@@ -269,16 +276,9 @@
    "options": [],
    "send": {
     "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"shift + E\"}],\"sequenceNumber\":45}",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"shift + E\"}],\"sequenceNumber\":46}",
     "encoding": "text"
-   },
-   "more": [
-    {
-     "kind": "bytes",
-     "data": "{\"action\":\"get\",\"sequenceNumber\":46}",
-     "encoding": "text"
-    }
-   ]
+   }
   },
   {
    "id": "toggleInputMeterOrientation",
@@ -311,6 +311,40 @@
    }
   },
   {
+   "id": "moveFrontTrace",
+   "name": "Trace Y Offset",
+   "options": [
+    {
+     "id": "selectedDirection",
+     "label": "Direction",
+     "type": "select",
+     "default": "up",
+     "choices": [
+      {
+       "id": "up",
+       "label": "Up"
+      },
+      {
+       "id": "down",
+       "label": "Down"
+      }
+     ],
+     "help": "Which direction do you want?"
+    }
+   ],
+   "send": {
+    "kind": "bytes",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command + cursor {{option.selectedDirection|map}}}",
+    "encoding": "text"
+   },
+   "maps": {
+    "selectedDirection": {
+     "up": "up\"}],\"sequenceNumber\":64",
+     "down": "down\"}],\"sequenceNumber\":65"
+    }
+   }
+  },
+  {
    "id": "clearTraceOffset",
    "name": "Clear Top Trace Y Offset",
    "options": [],
@@ -331,51 +365,12 @@
    }
   },
   {
-   "id": "toggleBar",
-   "name": "Toggle Bar",
-   "options": [
-    {
-     "id": "selectedBar",
-     "label": "Bar",
-     "type": "select",
-     "default": "O",
-     "choices": [
-      {
-       "id": "O",
-       "label": "Control"
-      },
-      {
-       "id": "U",
-       "label": "Command"
-      },
-      {
-       "id": "B",
-       "label": "Data"
-      }
-     ],
-     "help": "Which direction do you want?"
-    }
-   ],
-   "send": {
-    "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"{{option.selectedBar|map}}}",
-    "encoding": "text"
-   },
-   "maps": {
-    "selectedBar": {
-     "O": "O\"}],\"sequenceNumber\":68",
-     "U": "U\"}],\"sequenceNumber\":69",
-     "B": "B\"}],\"sequenceNumber\":70"
-    }
-   }
-  },
-  {
    "id": "lockCursorToPeak",
    "name": "Lock Cursor To Peak",
    "options": [],
    "send": {
     "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command + P\"}],\"sequenceNumber\":71}",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command + P\"}],\"sequenceNumber\":72}",
     "encoding": "text"
    }
   },
@@ -385,16 +380,9 @@
    "options": [],
    "send": {
     "kind": "bytes",
-    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command + X\"}],\"sequenceNumber\":72}",
+    "data": "{\"action\":\"issueCommand\",\"properties\":[{\"keypress\":\"command + X\"}],\"sequenceNumber\":73}",
     "encoding": "text"
-   },
-   "more": [
-    {
-     "kind": "bytes",
-     "data": "{\"action\":\"get\",\"sequenceNumber\":73}",
-     "encoding": "text"
-    }
-   ]
+   }
   },
   {
    "id": "moveLockedCursor",

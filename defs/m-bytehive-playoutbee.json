@@ -55,14 +55,7 @@
     "kind": "http",
     "method": "GET",
     "path": "/api/next"
-   },
-   "more": [
-    {
-     "kind": "http",
-     "method": "GET",
-     "path": "/socket.io/?EIO=4&transport=polling&t=Q8ftLCC&b64=1"
-    }
-   ]
+   }
   },
   {
    "id": "previous",
@@ -185,8 +178,8 @@
    }
   },
   {
-   "id": "volume",
-   "name": "Set Volume of Asset",
+   "id": "rotate",
+   "name": "Set Rotation of Asset",
    "options": [
     {
      "id": "clip",
@@ -195,16 +188,47 @@
      "default": "0"
     },
     {
-     "id": "volume",
-     "label": "Volume",
-     "type": "text",
-     "default": "0"
+     "id": "rotation",
+     "label": "Rotation",
+     "type": "select",
+     "default": "0",
+     "choices": [
+      {
+       "id": "0",
+       "label": "0"
+      },
+      {
+       "id": "90",
+       "label": "90"
+      },
+      {
+       "id": "180",
+       "label": "180"
+      },
+      {
+       "id": "270",
+       "label": "270"
+      },
+      {
+       "id": "360",
+       "label": "360"
+      }
+     ]
     }
    ],
    "send": {
     "kind": "http",
     "method": "GET",
-    "path": "/api/asset/{{option.clip}}/volume/{{option.volume}}"
+    "path": "/api/asset/{{option.clip}}/rotate/{{option.rotation|map}}0"
+   },
+   "maps": {
+    "rotation": {
+     "0": "",
+     "90": "9",
+     "180": "18",
+     "270": "27",
+     "360": "36"
+    }
    }
   }
  ],

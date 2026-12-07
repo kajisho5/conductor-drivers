@@ -48,7 +48,7 @@
     "kind": "http",
     "method": "POST",
     "path": "/api/v2/write?org=&bucket=&precision=ns",
-    "body": "example,tag1=value1,tag2=value2 value=0 1795998906521055503\nexample,tag1=value1,tag2=value2 value=\"0\" 1795998906645248296\nexample,tag1=value1,tag2=value2 field=T 1795998906767601990\nexampleMeasurement,tag1=value1,tag2=value2 field1=1234.5,field2=\"value2\" 1795998906890000000",
+    "body": "example,tag1=value1,tag2=value2 value=0 1796603026413212654\nexample,tag1=value1,tag2=value2 value=\"0\" 1796603026535980148\nexample,tag1=value1,tag2=value2 field=T 1796603026657561911\nexampleMeasurement,tag1=value1,tag2=value2 field1=1234.5,field2=\"value2\" 1796603026780000000",
     "contentType": "text/plain; charset=utf-8"
    }
   }

@@ -550,8 +550,8 @@
      "GSA": "A",
      "GSS": "S",
      "GSI": "I",
-     "GSO": "O",
-     "GSM": "M\\r\\nGS",
+     "GSO": "O\\r\\nGS",
+     "GSM": "M",
      "GSN": "N",
      "GSX": "X"
     }

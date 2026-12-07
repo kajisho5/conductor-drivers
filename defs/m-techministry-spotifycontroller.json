@@ -36,18 +36,31 @@
  ],
  "actions": [
   {
-   "id": "repeatOn",
-   "name": "Repeat On",
+   "id": "play",
+   "name": "Play",
    "options": [],
    "send": {
     "kind": "http",
     "method": "GET",
-    "path": "/socket.io/?EIO=4&transport=polling&t=Q8fuNVF&b64=1"
+    "path": "/socket.io/?EIO=4&transport=polling&t=Q9Duv30&b64=1"
    }
   }
  ],
  "feedbacks": [],
  "variables": [],
+ "presets": [
+  {
+   "id": "0",
+   "category": "Playback",
+   "name": "Play",
+   "text": "PLAY",
+   "backgroundColor": "#000000",
+   "action": {
+    "definitionId": "play",
+    "options": {}
+   }
+  }
+ ],
  "evidence": [
   {
    "title": "公開 OSS のモジュールから自動変換（MIT）",

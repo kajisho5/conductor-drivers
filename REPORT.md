@@ -1,43 +1,43 @@
 # 変換の結果
 
-作成：2026-11-30T00:47:19.775Z
+作成：2026-12-07T00:37:06.315Z
 
 | 結果 | 数 | 意味 |
 |---|---|---|
 | full | 89 | 全部の動作を送れる |
 | partial | 204 | 一部の動作を送れる |
-| list-only | 39 | 動作の一覧は取れたが、送る内容を作れなかった |
-| no-send | 232 | 動作を実行しても何も送らなかった（返事待ち・独自の接続手順など） |
+| list-only | 41 | 動作の一覧は取れたが、送る内容を作れなかった |
+| no-send | 230 | 動作を実行しても何も送らなかった（返事待ち・独自の接続手順など） |
 | failed / crashed | 17 | モジュールが起動しなかった |
 | excluded-name | 4 | 元のソフトの名前の機器（表示名に出せないので除外） |
 | license | 2 | ライセンスが再利用を許していないので除外 |
 | builtin | 13 | アプリに組み込みの定義がある（送れる動作は builtin/ に出し、組み込みの定義へ足す） |
 | 合計 | 600 | |
 
-送れる動作：3908 / 8403
+送れる動作：3907 / 8403
 
 ## 送れなかった理由（動作の数）
 
-- no-send: 806
-- error: 230
-- overlap: 219
-- text-slot: 192
+- no-send: 816
+- error: 232
+- overlap: 216
+- text-slot: 193
 - not-run: 143
-- number-slot: 124
-- verify-mismatch: 97
+- number-slot: 127
+- verify-mismatch: 96
 - option-breaks-send: 59
 - osc-no-send: 54
 - verify-path: 31
-- verify-no-send: 27
+- verify-no-send: 28
 - parts-origin-differs: 27
 - map-twice: 22
 - two-options-one-arg: 20
-- verify-multi-request: 15
 - path-overlap: 15
+- verify-multi-request: 14
+- part0-number-slot: 12
 - body-number-slot: 12
 - too-many-choices: 11
 - part0-osc-address-overlap: 11
-- part0-number-slot: 11
 - body-text-slot: 10
 - part0-osc-string-overlap: 10
 - verify-body: 10
@@ -50,22 +50,22 @@
 - verify-osc-int: 6
 - osc-string-number-slot: 6
 - origin-differs: 5
+- multi-request: 5
 - osc-arg-count: 4
-- multi-datagram: 4
-- multi-request: 4
-- part0-option-breaks-send: 4
 - part0-verify-multi-request: 4
+- multi-datagram: 4
+- part0-option-breaks-send: 4
 - port-differs: 4
 - body-overlap: 3
 - osc-address-too-many-choices: 3
 - path-text-slot: 3
 - ws-binary: 3
-- parts-map-differs: 3
 - part0-osc-multi-datagram: 2
 - part0-map-twice: 2
 - osc-address-overlap: 2
 - part1-path-text-slot: 2
 - osc-string-text-slot: 2
+- parts-map-differs: 2
 - part0-overlap: 2
 - osc-type-text-slot: 1
 - part1-path-too-many-choices: 1
@@ -81,7 +81,6 @@
 - part0-body-number-slot: 1
 - part1-verify-osc-int: 1
 - part0-verify-path: 1
-- part0-text-slot: 1
 - part0-verify-mismatch: 1
 - part0-verify-no-send: 1
 - origin-varies: 1
@@ -98,7 +97,7 @@
 | adder-infinity100xseries | Adder Infinity 1000R Series / Infinity 2020R Series | list-only | 0 / 1 | MIT |
 | adder-xdip | Adder XDIP | failed | 0 / 5 | MIT |
 | adlerluiz-ytmdesktop | adlerluiz YouTube Music Desktop | no-send | 0 / 0 | MIT |
-| aetaaudio-codecs | AETA HIFISCOOP 3 / SCOOP 3 / SCOOP 4+ / SCOOPY+ / Scoop5 S / Scoop5 S-IP / Sc… | partial | 51 / 58 | MIT |
+| aetaaudio-codecs | AETA HIFISCOOP 3 / SCOOP 3 / SCOOP 4+ / SCOOPY+ / Scoop5 S / Scoop5 S-IP / Sc… | partial | 50 / 58 | MIT |
 | agf-characterworks | AGF Characterworks | partial | 2 / 3 | MIT |
 | aimedia-encoder-captions | AI Media AV 610 / HD 1492 / HD 492 | no-send | 0 / 0 | MIT |
 | aimedia-icap | AI Media iCap Portal | no-send | 0 / 1 | MIT |
@@ -129,7 +128,7 @@
 | arri-tally | Arri Alexa / Amira | full | 1 / 1 | MIT |
 | aten-matrix | ATEN Matrix | full | 2 / 2 | MIT |
 | atlasied-atmosphere | AtlasIED Atmosphere | partial | 15 / 24 | MIT |
-| attend2it-speakertimer | Attend2IT Speakertimer.co.uk | partial | 1 / 10 | MIT |
+| attend2it-speakertimer | Attend2IT Speakertimer.co.uk | list-only | 0 / 10 | MIT |
 | audac-mtx | Audac MTX48/88 | partial | 9 / 11 | MIT |
 | audinate-dante-ddm | Audinate Dante | no-send | 0 / 0 | MIT |
 | audinate-dantecontroller | Audinate Dante Controller | no-send | 0 / 0 | MIT |
@@ -172,7 +171,7 @@
 | behringer-x32 | Behringer/Midas X32/M32 | failed | 0 / 0 | MIT |
 | behringer-xair | Behringer/Midas XR/MR / XAir / XR12 / XR16 / X18 / XR18 | partial | 36 / 84 | MIT |
 | betr-support | Betr Production Betr Support | full | 1 / 1 | MIT |
-| biamp-audia | Biamp Audia / Nexia | partial | 4 / 6 | MIT |
+| biamp-audia | Biamp Audia / Nexia | partial | 3 / 6 | MIT |
 | biamp-tesira | Biamp TesiraFORTE | partial | 2 / 10 | MIT |
 | binary-moipcontroller | Binary B-900-MOIP-4K-CTRL | full | 10 / 10 | MIT |
 | binwiederhier-ntfy | Philipp C. Heckel Ntfy | failed | 0 / 3 | MIT |
@@ -221,7 +220,7 @@
 | chilibytes-pdfosc | ChiliBytes PDFOSC | no-send | 0 / 7 | MIT |
 | christie-projector | Christie Projector | full | 67 / 67 | MIT |
 | christie-spyder | Christie Spyder X20/X80 | full | 9 / 9 | ISC |
-| churchapps-freeshow | ChurchApps FreeShow | list-only | 0 / 42 | MIT |
+| churchapps-freeshow | ChurchApps FreeShow | partial | 1 / 42 | MIT |
 | chyronhego-lyric | ChyronHego Lyric | partial | 3 / 8 | MIT |
 | cinegy-capture | Cinegy Capture | partial | 2 / 3 | MIT |
 | cisco-roomos | Cisco RoomOS | list-only | 0 / 32 | MIT |
@@ -264,7 +263,7 @@
 | disguise-osc | Disguise OSC | no-send | 0 / 35 | MIT |
 | disguise-smc | Disguise - SMC | full | 6 / 6 | MIT |
 | dmxcontrolprojects-dmxcontrol3 | DMXControl Projects e.V. DMXControl 3 | no-send | 0 / 5 | MIT |
-| dolby-cinemaprocessor | Dolby Cinema Processor | partial | 6 / 11 | MIT |
+| dolby-cinemaprocessor | Dolby Cinema Processor | partial | 7 / 11 | MIT |
 | dtvideolabs-playbackproplus | DT Videolabs PlaybackPro Plus | full | 45 / 45 | MIT |
 | easyrecord-cgcontrol | Easyrecord CG control | partial | 1 / 2 | MIT |
 | eaton-epdu | Eaton ePDU | no-send | 0 / 5 | MIT |
@@ -359,7 +358,7 @@
 | highpass-upc | HighPass UPC -Ultimate Presentation Control | no-send | 0 / 15 | MIT |
 | hive-beebox | Hive Beeblade / Beebox | no-send | 0 / 7 | MIT |
 | hollyland-solidcom | Hollyland Solidcom | no-send | 0 / 4 | MIT |
-| hologfx-holographics | hologfx.io Holographics | partial | 1 / 6 | MIT |
+| hologfx-holographics | hologfx.io Holographics | list-only | 0 / 6 | MIT |
 | homeassistant-server | Home Assistant Server | no-send | 0 / 15 | MIT |
 | ibm-watson | IBM Watson | partial | 5 / 6 | MIT |
 | iccms-sib | IC Control Media & Sport AB Sport In The Box | partial | 2 / 3 | MIT |
@@ -378,11 +377,11 @@
 | interspace-mastercuev7 | Interspace Industries MasterCue V7 | partial | 5 / 10 | MIT |
 | iobroker-ws | ioBroker WebSockets | no-send | 0 / 5 | MIT |
 | ioversal-vertex | ioversal Vertex | partial | 10 / 12 | MIT |
-| ipl-ocp | Inkling Performance Labs Overlay Control Panel | partial | 3 / 20 | MIT |
+| ipl-ocp | Inkling Performance Labs Overlay Control Panel | partial | 2 / 20 | MIT |
 | irisdown-countdowntimer | Irisdown Countdown Timer | full | 9 / 9 | MIT |
 | irisdown-remoteshowcontrol | Irisdown Remote Show Control | partial | 9 / 10 | MIT |
-| josephadams-gamepadio | Joseph Adams gamepad-io | partial | 1 / 22 | MIT |
-| josephadams-scriptlauncher | Joseph Adams Script Launcher | list-only | 0 / 77 | MIT |
+| josephadams-gamepadio | Joseph Adams gamepad-io | list-only | 0 / 22 | MIT |
+| josephadams-scriptlauncher | Joseph Adams Script Launcher | partial | 1 / 77 | MIT |
 | joy-playdeck | JOY event & media Playdeck | full | 57 / 57 | MIT |
 | jozeemedia-jcounter | Jozee Media Solutions J-Counter | no-send | 0 / 4 | MIT |
 | julusian-test | Julusian Test | no-send | 0 / 1 | MIT |
@@ -508,7 +507,7 @@
 | planningcenter-serviceslive | Planning Center Online Services Live | no-send | 0 / 19 | MIT |
 | pnh-opencountdown | [Project-Name-Here] opencountdown | license | 0 / 10 | LGPL-3.0 |
 | pnh-soundr | [Project-Name-Here] Soundr | license | 0 / 4 | LGPL-3.0 |
-| polecam-autopod | Polecam Autopod+ / Panapod | partial | 15 / 22 | MIT |
+| polecam-autopod | Polecam Autopod+ / Panapod | partial | 16 / 22 | MIT |
 | powersoft-amplifiers | Powersoft Amplifier | partial | 13 / 19 | MIT |
 | presentationtools-aps | PresentationTools Auto Presentation Switcher | partial | 25 / 46 | MIT |
 | presentationtools-cuetimer | PresentationTools CueTimer | partial | 33 / 34 | MIT |
@@ -619,8 +618,8 @@
 | techministry-beacon | Tech Ministry Beacon | no-send | 0 / 6 | MIT |
 | techministry-midirelay | Tech Ministry MIDI Relay | list-only | 0 / 10 | MIT |
 | techministry-spotifycontroller | Tech Ministry Spotify Controller | partial | 1 / 19 | MIT |
-| techministry-tallyarbiter | Tech Ministry Tally Arbiter | no-send | 0 / 3 | MIT |
-| techministry-timekeeper | Tech Ministry TimeKeeper | no-send | 0 / 8 | MIT |
+| techministry-tallyarbiter | Tech Ministry Tally Arbiter | partial | 1 / 3 | MIT |
+| techministry-timekeeper | Tech Ministry TimeKeeper | list-only | 0 / 8 | MIT |
 | telegram-bot | Telegram Bot | no-send | 0 / 0 | MIT |
 | telestream-prism | Telestream Prism / MPI2 / MPX2 / MPD / MPP / MPS | partial | 141 / 171 | MIT |
 | televic-confero | Televic Plixus MME / Plixus AE-R / Plixus WAP / D-Cerno AE | partial | 3 / 4 | MIT |
