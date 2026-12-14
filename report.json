@@ -129,12 +129,11 @@
   "license": "MIT",
   "status": "ok",
   "actions": 58,
-  "converted": 50,
+  "converted": 51,
   "reasons": {
    "no-send": 3,
    "text-slot": 1,
-   "verify-mismatch": 3,
-   "number-slot": 1
+   "verify-mismatch": 3
   },
   "errors": [],
   "chatty": false,
@@ -234,11 +233,11 @@
   "license": "MIT",
   "status": "ok",
   "actions": 17,
-  "converted": 13,
+  "converted": 12,
   "reasons": {
    "verify-path": 1,
    "verify-multi-request": 1,
-   "part0-verify-multi-request": 1,
+   "parts-map-differs": 2,
    "path-overlap": 1
   },
   "errors": [],
@@ -253,9 +252,9 @@
   "license": "MIT",
   "status": "ok",
   "actions": 21,
-  "converted": 19,
+  "converted": 20,
   "reasons": {
-   "verify-multi-request": 2
+   "verify-multi-request": 1
   },
   "errors": [],
   "chatty": false,
@@ -285,9 +284,9 @@
   "license": "MIT",
   "status": "ok",
   "actions": 14,
-  "converted": 3,
+  "converted": 4,
   "reasons": {
-   "overlap": 10,
+   "overlap": 9,
    "too-many-choices": 1
   },
   "errors": [],
@@ -627,7 +626,7 @@
    "verify-no-send": 1
   },
   "errors": [],
-  "chatty": false,
+  "chatty": true,
   "truncated": false,
   "result": "list-only"
  },
@@ -1834,7 +1833,8 @@
   "actions": 6,
   "converted": 0,
   "reasons": {
-   "number-slot": 4,
+   "number-slot": 3,
+   "overlap": 1,
    "no-send": 2
   },
   "errors": [],
@@ -1863,15 +1863,16 @@
   "license": "MIT",
   "status": "ok",
   "actions": 107,
-  "converted": 78,
+  "converted": 79,
   "reasons": {
    "no-send": 18,
-   "verify-multi-request": 4,
+   "verify-multi-request": 3,
    "error": 1,
    "part1-path-number-slot": 1,
    "verify-no-send": 2,
    "multi-request": 1,
-   "part1-path-text-slot": 2
+   "part1-path-text-slot": 1,
+   "parts-map-differs": 1
   },
   "errors": [],
   "chatty": false,
@@ -2052,15 +2053,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 42,
-  "converted": 1,
+  "converted": 0,
   "reasons": {
-   "no-send": 40,
+   "no-send": 41,
    "error": 1
   },
   "errors": [],
   "chatty": false,
   "truncated": false,
-  "result": "partial"
+  "result": "list-only"
  },
  {
   "id": "chyronhego-lyric",
@@ -2368,12 +2369,11 @@
   "actions": 50,
   "converted": 6,
   "reasons": {
-   "overlap": 21,
-   "option-breaks-send": 10,
-   "number-slot": 6,
-   "verify-mismatch": 1,
-   "no-send": 5,
-   "text-slot": 1
+   "overlap": 22,
+   "option-breaks-send": 11,
+   "text-slot": 2,
+   "number-slot": 4,
+   "no-send": 5
   },
   "errors": [],
   "chatty": false,
@@ -2716,10 +2716,10 @@
   "license": "MIT",
   "status": "ok",
   "actions": 11,
-  "converted": 7,
+  "converted": 6,
   "reasons": {
    "number-slot": 2,
-   "no-send": 1,
+   "no-send": 2,
    "text-slot": 1
   },
   "errors": [],
@@ -3003,8 +3003,9 @@
   "actions": 7,
   "converted": 0,
   "reasons": {
-   "option-breaks-send": 6,
-   "text-slot": 1
+   "option-breaks-send": 3,
+   "text-slot": 3,
+   "no-send": 1
   },
   "errors": [],
   "chatty": false,
@@ -3277,7 +3278,8 @@
   "converted": 0,
   "reasons": {
    "option-breaks-send": 3,
-   "text-slot": 2
+   "text-slot": 1,
+   "part0-number-slot": 1
   },
   "errors": [],
   "chatty": false,
@@ -3551,7 +3553,8 @@
   "actions": 2,
   "converted": 0,
   "reasons": {
-   "number-slot": 2
+   "option-breaks-send": 1,
+   "number-slot": 1
   },
   "errors": [],
   "chatty": false,
@@ -4176,15 +4179,14 @@
   "license": "MIT",
   "status": "ok",
   "actions": 6,
-  "converted": 0,
+  "converted": 1,
   "reasons": {
-   "no-send": 5,
-   "verify-no-send": 1
+   "no-send": 5
   },
   "errors": [],
-  "chatty": false,
+  "chatty": true,
   "truncated": false,
-  "result": "list-only"
+  "result": "partial"
  },
  {
   "id": "homeassistant-server",
@@ -4472,9 +4474,10 @@
   "license": "MIT",
   "status": "ok",
   "actions": 20,
-  "converted": 2,
+  "converted": 1,
   "reasons": {
-   "no-send": 18
+   "no-send": 18,
+   "verify-no-send": 1
   },
   "errors": [],
   "chatty": false,
@@ -4525,7 +4528,7 @@
    "verify-no-send": 1
   },
   "errors": [],
-  "chatty": true,
+  "chatty": false,
   "truncated": false,
   "result": "list-only"
  },
@@ -4538,8 +4541,8 @@
   "actions": 77,
   "converted": 1,
   "reasons": {
-   "no-send": 75,
-   "verify-no-send": 1
+   "no-send": 74,
+   "verify-no-send": 2
   },
   "errors": [],
   "chatty": false,
@@ -4625,10 +4628,9 @@
   "actions": 13,
   "converted": 8,
   "reasons": {
-   "part0-body-text-slot": 1,
+   "part0-body-text-slot": 2,
    "part0-body-number-slot": 1,
-   "body-text-slot": 2,
-   "multi-request": 1
+   "body-text-slot": 2
   },
   "errors": [],
   "chatty": false,
@@ -6447,12 +6449,11 @@
   "license": "MIT",
   "status": "ok",
   "actions": 22,
-  "converted": 16,
+  "converted": 17,
   "reasons": {
    "no-send": 2,
-   "verify-multi-request": 1,
-   "parts-map-differs": 1,
-   "part0-verify-multi-request": 2
+   "verify-multi-request": 2,
+   "part0-verify-multi-request": 1
   },
   "errors": [],
   "chatty": false,
@@ -6649,10 +6650,10 @@
   "actions": 32,
   "converted": 23,
   "reasons": {
-   "option-breaks-send": 5,
+   "option-breaks-send": 4,
    "text-slot": 2,
-   "part0-number-slot": 1,
-   "parts-map-differs": 1
+   "parts-map-differs": 2,
+   "part0-text-slot": 1
   },
   "errors": [],
   "chatty": false,
@@ -7297,9 +7298,10 @@
   "license": "MIT",
   "status": "ok",
   "actions": 38,
-  "converted": 37,
+  "converted": 36,
   "reasons": {
-   "overlap": 1
+   "overlap": 1,
+   "verify-mismatch": 1
   },
   "errors": [],
   "chatty": false,
@@ -7739,11 +7741,19 @@
  },
  {
   "id": "sony-cled",
-  "result": "crashed",
-  "errors": [
-   "host exited 1",
-   "sony-cled: ok actions=16 runs=16 44558ms\nsony-cled: ok actions=16 runs=16 69607ms (chatty)\nfile:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468\n  writeFileSync(outFile, JSON.stringify(res));\n                              ^\n\nRangeError: Invalid string length\n    at JSON.stringify (<anonymous>)\n    at file:///home/runner/work/conductor-drivers/conductor-drivers/tools/host.mjs:468:31\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n\nNode.js v22.23.5\n"
-  ]
+  "name": "Sony ZRCT-300",
+  "manufacturer": "Sony",
+  "license": "MIT",
+  "status": "ok",
+  "actions": 16,
+  "converted": 0,
+  "reasons": {
+   "error": 16
+  },
+  "errors": [],
+  "chatty": true,
+  "truncated": false,
+  "result": "list-only"
  },
  {
   "id": "sony-ptz",
@@ -7988,10 +7998,10 @@
   "license": "MIT",
   "status": "ok",
   "actions": 32,
-  "converted": 28,
+  "converted": 27,
   "reasons": {
    "verify-multi-request": 2,
-   "path-overlap": 2
+   "path-overlap": 3
   },
   "errors": [],
   "chatty": false,
@@ -8159,11 +8169,11 @@
   "actions": 10,
   "converted": 0,
   "reasons": {
-   "verify-no-send": 1,
-   "no-send": 9
+   "no-send": 9,
+   "verify-no-send": 1
   },
   "errors": [],
-  "chatty": true,
+  "chatty": false,
   "truncated": false,
   "result": "list-only"
  },
@@ -8174,14 +8184,15 @@
   "license": "MIT",
   "status": "ok",
   "actions": 19,
-  "converted": 1,
+  "converted": 0,
   "reasons": {
-   "no-send": 18
+   "no-send": 18,
+   "verify-no-send": 1
   },
   "errors": [],
-  "chatty": false,
+  "chatty": true,
   "truncated": false,
-  "result": "partial"
+  "result": "list-only"
  },
  {
   "id": "techministry-tallyarbiter",
@@ -8190,15 +8201,12 @@
   "license": "MIT",
   "status": "ok",
   "actions": 3,
-  "converted": 1,
-  "reasons": {
-   "no-send": 1,
-   "error": 1
-  },
+  "converted": 0,
+  "reasons": {},
   "errors": [],
   "chatty": false,
   "truncated": false,
-  "result": "partial"
+  "result": "no-send"
  },
  {
   "id": "techministry-timekeeper",
@@ -8214,7 +8222,7 @@
    "error": 1
   },
   "errors": [],
-  "chatty": true,
+  "chatty": false,
   "truncated": false,
   "result": "list-only"
  },

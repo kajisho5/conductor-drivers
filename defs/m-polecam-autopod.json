@@ -132,7 +132,14 @@
     "kind": "http",
     "method": "GET",
     "path": "/cgi-bin/aw_ptz?cmd=%23R10&res=1"
-   }
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/cgi-bin/aw_ptz?cmd=%23APC&res=1"
+    }
+   ]
   },
   {
    "id": "singleLeg",
@@ -142,14 +149,7 @@
     "kind": "http",
     "method": "GET",
     "path": "/cgi-bin/aw_ptz?cmd=%23R11&res=1"
-   },
-   "more": [
-    {
-     "kind": "http",
-     "method": "GET",
-     "path": "/cgi-bin/aw_ptz?cmd=%23APC&res=1"
-    }
-   ]
+   }
   },
   {
    "id": "dualLeg",
@@ -169,6 +169,53 @@
     "kind": "http",
     "method": "GET",
     "path": "/cgi-bin/aw_ptz?cmd=%23R16&res=1"
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/cgi-bin/aw_ptz?cmd=%23V%3F&res=1"
+    }
+   ]
+  },
+  {
+   "id": "autoCalibrate",
+   "name": "Set autocalibration",
+   "options": [
+    {
+     "id": "val",
+     "label": "Auto calibration",
+     "type": "select",
+     "default": "0",
+     "choices": [
+      {
+       "id": "0",
+       "label": "Off"
+      },
+      {
+       "id": "1",
+       "label": "On"
+      }
+     ]
+    }
+   ],
+   "send": {
+    "kind": "http",
+    "method": "GET",
+    "path": "/cgi-bin/aw_ptz?cmd=%23D1{{option.val|map}}&res=1"
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/cgi-bin/aw_ptz?cmd=%23D1&res=1"
+    }
+   ],
+   "maps": {
+    "val": {
+     "0": "0",
+     "1": "1"
+    }
    }
   },
   {
@@ -179,7 +226,14 @@
     "kind": "http",
     "method": "GET",
     "path": "/cgi-bin/aw_ptz?cmd=%23R14&res=1"
-   }
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/cgi-bin/aw_ptz?cmd=%23RER&res=1"
+    }
+   ]
   },
   {
    "id": "stopDemoMode",
@@ -199,14 +253,7 @@
     "kind": "http",
     "method": "GET",
     "path": "/cgi-bin/aw_ptz?cmd=%23R18&res=1"
-   },
-   "more": [
-    {
-     "kind": "http",
-     "method": "GET",
-     "path": "/cgi-bin/aw_ptz?cmd=%23RER&res=1"
-    }
-   ]
+   }
   },
   {
    "id": "reboot",
@@ -330,6 +377,19 @@
    "action": {
     "definitionId": "calib",
     "options": {}
+   }
+  },
+  {
+   "id": "autocal",
+   "category": "Options/Operations",
+   "name": "Autocalibrate",
+   "text": "Auto calibrate:",
+   "backgroundColor": "#000000",
+   "action": {
+    "definitionId": "autoCalibrate",
+    "options": {
+     "val": "1"
+    }
    }
   }
  ],

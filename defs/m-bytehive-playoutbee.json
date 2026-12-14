@@ -25,7 +25,14 @@
     "kind": "http",
     "method": "GET",
     "path": "/api/play"
-   }
+   },
+   "more": [
+    {
+     "kind": "http",
+     "method": "GET",
+     "path": "/socket.io/?EIO=4&transport=polling&t=Q9parYT&b64=1"
+    }
+   ]
   },
   {
    "id": "pause",
@@ -123,61 +130,6 @@
    }
   },
   {
-   "id": "setAction",
-   "name": "Set Action of Asset",
-   "options": [
-    {
-     "id": "clip",
-     "label": "Clip",
-     "type": "text",
-     "default": "0"
-    },
-    {
-     "id": "action",
-     "label": "Action",
-     "type": "select",
-     "default": "true",
-     "choices": [
-      {
-       "id": "0",
-       "label": "pause"
-      },
-      {
-       "id": "1",
-       "label": "playNext"
-      },
-      {
-       "id": "2",
-       "label": "next"
-      },
-      {
-       "id": "3",
-       "label": "loop"
-      },
-      {
-       "id": "4",
-       "label": "reset"
-      }
-     ]
-    }
-   ],
-   "send": {
-    "kind": "http",
-    "method": "GET",
-    "path": "/api/asset/{{option.clip}}/action/{{option.action|map}}"
-   },
-   "maps": {
-    "action": {
-     "0": "0",
-     "1": "1",
-     "2": "2",
-     "3": "3",
-     "4": "4",
-     "true": "true"
-    }
-   }
-  },
-  {
    "id": "rotate",
    "name": "Set Rotation of Asset",
    "options": [
@@ -229,6 +181,29 @@
      "270": "27",
      "360": "36"
     }
+   }
+  },
+  {
+   "id": "volume",
+   "name": "Set Volume of Asset",
+   "options": [
+    {
+     "id": "clip",
+     "label": "Clip",
+     "type": "text",
+     "default": "0"
+    },
+    {
+     "id": "volume",
+     "label": "Volume",
+     "type": "text",
+     "default": "0"
+    }
+   ],
+   "send": {
+    "kind": "http",
+    "method": "GET",
+    "path": "/api/asset/{{option.clip}}/volume/{{option.volume}}"
    }
   }
  ],

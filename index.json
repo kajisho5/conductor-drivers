@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-07T00:37:06.315Z",
+ "generatedAt": "2026-12-14T08:16:48.778Z",
  "drivers": [
   {
    "id": "m-ableton-osc",
@@ -53,9 +53,9 @@
    "transport": "tcp",
    "version": "1.1.1-beta",
    "minAppVersion": "0.6.0",
-   "actions": 50,
+   "actions": 51,
    "allActions": 58,
-   "bytes": 31145
+   "bytes": 31472
   },
   {
    "id": "m-agf-characterworks",
@@ -86,9 +86,9 @@
    "transport": "http",
    "version": "2.4.2",
    "minAppVersion": "0.6.0",
-   "actions": 13,
+   "actions": 12,
    "allActions": 17,
-   "bytes": 10856
+   "bytes": 10230
   },
   {
    "id": "m-aja-kipro",
@@ -97,9 +97,9 @@
    "transport": "http",
    "version": "3.4.0",
    "minAppVersion": "0.6.0",
-   "actions": 19,
+   "actions": 20,
    "allActions": 21,
-   "bytes": 9486
+   "bytes": 9944
   },
   {
    "id": "m-aja-kumo",
@@ -119,9 +119,9 @@
    "transport": "tcp",
    "version": "2.3.0",
    "minAppVersion": "0.6.0",
-   "actions": 3,
+   "actions": 4,
    "allActions": 14,
-   "bytes": 1333012
+   "bytes": 1344090
   },
   {
    "id": "m-analogway-coreplay",
@@ -506,7 +506,7 @@
    "minAppVersion": "0.6.0",
    "actions": 12,
    "allActions": 12,
-   "bytes": 5550
+   "bytes": 5554
   },
   {
    "id": "m-boxcast-api",
@@ -539,7 +539,7 @@
    "minAppVersion": "0.6.0",
    "actions": 10,
    "allActions": 11,
-   "bytes": 16588
+   "bytes": 16260
   },
   {
    "id": "m-cablematters-matrix",
@@ -570,9 +570,9 @@
    "transport": "http",
    "version": "2.4.0",
    "minAppVersion": "0.6.0",
-   "actions": 78,
+   "actions": 79,
    "allActions": 107,
-   "bytes": 107879
+   "bytes": 108204
   },
   {
    "id": "m-captionkit-api",
@@ -661,17 +661,6 @@
    "actions": 9,
    "allActions": 9,
    "bytes": 6584
-  },
-  {
-   "id": "m-churchapps-freeshow",
-   "name": "ChurchApps FreeShow",
-   "category": "ChurchApps",
-   "transport": "http",
-   "version": "1.1.0",
-   "minAppVersion": "0.6.0",
-   "actions": 1,
-   "allActions": 42,
-   "bytes": 1174
   },
   {
    "id": "m-chyronhego-lyric",
@@ -792,7 +781,7 @@
    "minAppVersion": "0.6.0",
    "actions": 2,
    "allActions": 5,
-   "bytes": 1882
+   "bytes": 1880
   },
   {
    "id": "m-dahuasecurity-ptz",
@@ -814,7 +803,7 @@
    "minAppVersion": "0.6.0",
    "actions": 6,
    "allActions": 50,
-   "bytes": 9971
+   "bytes": 9446
   },
   {
    "id": "m-dashare-multiplay",
@@ -933,9 +922,9 @@
    "transport": "tcp",
    "version": "2.0.1",
    "minAppVersion": "0.6.0",
-   "actions": 7,
+   "actions": 6,
    "allActions": 11,
-   "bytes": 3611
+   "bytes": 3412
   },
   {
    "id": "m-dtvideolabs-playbackproplus",
@@ -1001,7 +990,7 @@
    "minAppVersion": "0.6.0",
    "actions": 8,
    "allActions": 10,
-   "bytes": 6000
+   "bytes": 6009
   },
   {
    "id": "m-etc-eos",
@@ -1323,6 +1312,17 @@
    "bytes": 1646
   },
   {
+   "id": "m-hologfx-holographics",
+   "name": "hologfx.io Holographics",
+   "category": "hologfx.io",
+   "transport": "http",
+   "version": "2.0.2",
+   "minAppVersion": "0.6.0",
+   "actions": 1,
+   "allActions": 6,
+   "bytes": 2122
+  },
+  {
    "id": "m-ibm-watson",
    "name": "IBM Watson",
    "category": "IBM",
@@ -1461,9 +1461,9 @@
    "transport": "http",
    "version": "4.0.0",
    "minAppVersion": "0.6.0",
-   "actions": 2,
+   "actions": 1,
    "allActions": 20,
-   "bytes": 1382
+   "bytes": 1169
   },
   {
    "id": "m-irisdown-countdowntimer",
@@ -1496,7 +1496,7 @@
    "minAppVersion": "0.6.0",
    "actions": 1,
    "allActions": 77,
-   "bytes": 1425
+   "bytes": 1423
   },
   {
    "id": "m-joy-playdeck",
@@ -2187,9 +2187,9 @@
    "transport": "http",
    "version": "1.0.3",
    "minAppVersion": "0.6.0",
-   "actions": 16,
+   "actions": 17,
    "allActions": 22,
-   "bytes": 6877
+   "bytes": 7900
   },
   {
    "id": "m-powersoft-amplifiers",
@@ -2277,7 +2277,7 @@
    "minAppVersion": "0.6.0",
    "actions": 23,
    "allActions": 32,
-   "bytes": 10671
+   "bytes": 10839
   },
   {
    "id": "m-red-rcp2",
@@ -2539,9 +2539,9 @@
    "transport": "tcp",
    "version": "1.1.0",
    "minAppVersion": "0.6.0",
-   "actions": 37,
+   "actions": 36,
    "allActions": 38,
-   "bytes": 48635
+   "bytes": 43453
   },
   {
    "id": "m-shure-mxn5",
@@ -2814,9 +2814,9 @@
    "transport": "http",
    "version": "2.3.1",
    "minAppVersion": "0.6.0",
-   "actions": 28,
+   "actions": 27,
    "allActions": 32,
-   "bytes": 17115
+   "bytes": 16200
   },
   {
    "id": "m-symetrix-dsp",
@@ -2861,28 +2861,6 @@
    "actions": 2,
    "allActions": 2,
    "bytes": 2245
-  },
-  {
-   "id": "m-techministry-spotifycontroller",
-   "name": "Tech Ministry Spotify Controller",
-   "category": "Tech Ministry",
-   "transport": "http",
-   "version": "2.3.0",
-   "minAppVersion": "0.6.0",
-   "actions": 1,
-   "allActions": 19,
-   "bytes": 1731
-  },
-  {
-   "id": "m-techministry-tallyarbiter",
-   "name": "Tech Ministry Tally Arbiter",
-   "category": "Tech Ministry",
-   "transport": "http",
-   "version": "2.2.1",
-   "minAppVersion": "0.6.0",
-   "actions": 1,
-   "allActions": 3,
-   "bytes": 1519
   },
   {
    "id": "m-telestream-prism",

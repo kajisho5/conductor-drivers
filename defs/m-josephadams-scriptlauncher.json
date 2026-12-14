@@ -30,13 +30,13 @@
  ],
  "actions": [
   {
-   "id": "macKillCoreAudio",
-   "name": "Mac | Restart CoreAudio",
+   "id": "stopSystemInfo",
+   "name": "Stop System Information",
    "options": [],
    "send": {
     "kind": "http",
     "method": "GET",
-    "path": "/socket.io/?EIO=4&transport=polling&t=j25w5unc"
+    "path": "/socket.io/?EIO=4&transport=polling&t=zk7epqut"
    }
   }
  ],
